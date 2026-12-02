@@ -103,7 +103,7 @@ function comprarWhatsApp() {
 
     // CAMBIA ESTE NÚMERO POR TU WHATSAPP
 
-    const telefono = "521XXXXXXXXXX";
+    const telefono = "2727082709";
 
     window.open(
         "https://wa.me/" + telefono +
